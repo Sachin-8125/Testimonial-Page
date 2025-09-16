@@ -1,0 +1,63 @@
+body{
+    margin:0;
+    padding:0;
+    background-color:whitesmoke;
+}
+.container{
+    display: flex;
+    gap: 8rem;
+
+}
+.left-side{
+    margin-left: 4rem;
+    margin-top: 8rem;
+    margin-bottom: 8rem;
+}
+.testimonials{
+    color: rgb(57, 55, 55);
+}
+.checklists{
+    color: gray;
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;;
+}
+.check{
+    display: flex;
+    gap: 10px;
+}
+.desc{
+    color: gray;
+}
+.logo{
+    display: flex;
+    gap: 10px;
+}
+.Navbar{
+    display:flex;
+    flex-direction:column;
+    gap: 3rem;
+}
+.gcompany{
+    background-color: white;
+    padding-top: 1rem;
+    padding-right: 3rem;
+    padding-left: 1rem;
+    padding-bottom: 1rem;
+    border-radius: 8px;
+    margin-left: 8rem;
+}
+.mcompany{
+    background-color: white;
+    padding-top: 1rem;
+    padding-right: 3rem;
+    padding-left: 1rem;
+    padding-bottom: 1rem;
+    border-radius: 8px;
+    margin-right: 8rem;
+}
+.right-side{
+    margin-top: 8rem;
+    margin-left: 4rem;
+}
